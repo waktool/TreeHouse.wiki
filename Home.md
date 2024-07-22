@@ -1,3 +1,7 @@
+<picture>
+  <img src="https://raw.githubusercontent.com/waktool/.github/main/assets/PS99_Secret_Key.png">
+</picture>
+
 # Tree House
 A Pet Simulator 99 macro for Windows.
 
