@@ -65,4 +65,4 @@ The following items are essential for the macro.
 # User Configuration
 
 ## Settings
-Settings are stored in the `Settings.ini` file. Any changes made to this file take effect immediately.
+Settings are stored in the `Settings\Settings.ini` file. Any changes made to this file take effect immediately.
