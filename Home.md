@@ -8,7 +8,7 @@ A Pet Simulator 99 macro for Windows.
 ## Functionality
 This macro automates digging in the Advanced Digsite featuring:
 * Breaking of chests
-* Collection of magic from the magic pools
+* Collection of magic from magic pools
 * Autoreconnect
 
 # Requirements
